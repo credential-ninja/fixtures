@@ -1,0 +1,37 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/multikey/v1"
+  ],
+  "id": "did:web:credential-ninja.github.io:fixtures:deactivated",
+  "alsoKnownAs": [
+    "did:webvh:QmbDA1grHifds9yCjxu544f6VrYC7vnQ9HMGtC1ej19Wr4:credential-ninja.github.io:fixtures:deactivated"
+  ],
+  "verificationMethod": [
+    {
+      "id": "did:web:credential-ninja.github.io:fixtures:deactivated#z6MkeoQDu8wm2qkf38RsGqguLS2sdVeMkM48ZHzFXv5ELqjo",
+      "controller": "did:web:credential-ninja.github.io:fixtures:deactivated",
+      "type": "Multikey",
+      "publicKeyMultibase": "z6MkeoQDu8wm2qkf38RsGqguLS2sdVeMkM48ZHzFXv5ELqjo"
+    }
+  ],
+  "authentication": [
+    "did:web:credential-ninja.github.io:fixtures:deactivated#z6MkeoQDu8wm2qkf38RsGqguLS2sdVeMkM48ZHzFXv5ELqjo"
+  ],
+  "assertionMethod": [
+    "did:web:credential-ninja.github.io:fixtures:deactivated#z6MkeoQDu8wm2qkf38RsGqguLS2sdVeMkM48ZHzFXv5ELqjo"
+  ],
+  "service": [
+    {
+      "id": "did:web:credential-ninja.github.io:fixtures:deactivated#files",
+      "type": "relativeRef",
+      "serviceEndpoint": "https://credential-ninja.github.io/fixtures/deactivated/"
+    },
+    {
+      "@context": "https://identity.foundation/linked-vp/contexts/v1",
+      "id": "did:web:credential-ninja.github.io:fixtures:deactivated#whois",
+      "type": "LinkedVerifiablePresentation",
+      "serviceEndpoint": "https://credential-ninja.github.io/fixtures/deactivated/whois.vp"
+    }
+  ]
+}
