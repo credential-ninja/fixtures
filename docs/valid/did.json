@@ -1,0 +1,37 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/multikey/v1"
+  ],
+  "id": "did:web:credential-ninja.github.io:fixtures:valid",
+  "alsoKnownAs": [
+    "did:webvh:QmSub7xvSV76HFZnJuwk7CeqES6HkeDYZ9Gq5DpdjYDv5L:credential-ninja.github.io:fixtures:valid"
+  ],
+  "verificationMethod": [
+    {
+      "id": "did:web:credential-ninja.github.io:fixtures:valid#z6Mktx93S8zQChaW6t5tQnQmtJW3jAadqm1ZRx8zfyMKahXR",
+      "controller": "did:web:credential-ninja.github.io:fixtures:valid",
+      "type": "Multikey",
+      "publicKeyMultibase": "z6Mktx93S8zQChaW6t5tQnQmtJW3jAadqm1ZRx8zfyMKahXR"
+    }
+  ],
+  "authentication": [
+    "did:web:credential-ninja.github.io:fixtures:valid#z6Mktx93S8zQChaW6t5tQnQmtJW3jAadqm1ZRx8zfyMKahXR"
+  ],
+  "assertionMethod": [
+    "did:web:credential-ninja.github.io:fixtures:valid#z6Mktx93S8zQChaW6t5tQnQmtJW3jAadqm1ZRx8zfyMKahXR"
+  ],
+  "service": [
+    {
+      "id": "did:web:credential-ninja.github.io:fixtures:valid#files",
+      "type": "relativeRef",
+      "serviceEndpoint": "https://credential-ninja.github.io/fixtures/valid/"
+    },
+    {
+      "@context": "https://identity.foundation/linked-vp/contexts/v1",
+      "id": "did:web:credential-ninja.github.io:fixtures:valid#whois",
+      "type": "LinkedVerifiablePresentation",
+      "serviceEndpoint": "https://credential-ninja.github.io/fixtures/valid/whois.vp"
+    }
+  ]
+}
