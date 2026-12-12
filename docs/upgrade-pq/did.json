@@ -1,0 +1,37 @@
+{
+  "@context": [
+    "https://www.w3.org/ns/did/v1",
+    "https://w3id.org/security/multikey/v1"
+  ],
+  "id": "did:web:credential-ninja.github.io:fixtures:upgrade-pq",
+  "alsoKnownAs": [
+    "did:webvh:QmYZ5drAshvLM6XsuEWBSvXg337TNrngmNjUvzsfM17QV1:credential-ninja.github.io:fixtures:upgrade-pq"
+  ],
+  "verificationMethod": [
+    {
+      "id": "did:web:credential-ninja.github.io:fixtures:upgrade-pq#z6MkkfKDLvPFHmksNpgBoHHdvWyi1uieTcsEAv6r3wue7wai",
+      "controller": "did:web:credential-ninja.github.io:fixtures:upgrade-pq",
+      "type": "Multikey",
+      "publicKeyMultibase": "z6MkkfKDLvPFHmksNpgBoHHdvWyi1uieTcsEAv6r3wue7wai"
+    }
+  ],
+  "authentication": [
+    "did:web:credential-ninja.github.io:fixtures:upgrade-pq#z6MkkfKDLvPFHmksNpgBoHHdvWyi1uieTcsEAv6r3wue7wai"
+  ],
+  "assertionMethod": [
+    "did:web:credential-ninja.github.io:fixtures:upgrade-pq#z6MkkfKDLvPFHmksNpgBoHHdvWyi1uieTcsEAv6r3wue7wai"
+  ],
+  "service": [
+    {
+      "id": "did:web:credential-ninja.github.io:fixtures:upgrade-pq#files",
+      "type": "relativeRef",
+      "serviceEndpoint": "https://credential-ninja.github.io/fixtures/upgrade-pq/"
+    },
+    {
+      "@context": "https://identity.foundation/linked-vp/contexts/v1",
+      "id": "did:web:credential-ninja.github.io:fixtures:upgrade-pq#whois",
+      "type": "LinkedVerifiablePresentation",
+      "serviceEndpoint": "https://credential-ninja.github.io/fixtures/upgrade-pq/whois.vp"
+    }
+  ]
+}
