@@ -19,7 +19,11 @@ That draft is not final, so this log may stop being valid as it changes.
 | 4 | `did:webvh:1.1` | `mldsa65-jcs-2024` | none, so the ML-DSA-65 key stays authorized |
 
 There is no ML-DSA-87 entry: `mldsa87-jcs-2024` is still pending in the draft.
-Proofs identify keys as `did:key:<multikey>#<multikey>`, as the draft requires.
+Ed25519 proofs identify the key as `did:key:<multikey>#<multikey>`. ML-DSA
+proofs use `did:key:<multikey>#vm`, as in
+[w3c-ccg/did-key-spec#78](https://github.com/w3c-ccg/did-key-spec/pull/78).
+This departs from #325, which writes `did:key:<multikey>#<multikey>` for every
+key type, in anticipation of v1.1 adopting the `#vm` form.
 
 The folder holds `did.jsonl`, `did.json` (the parallel `did:web` document) and
 `seeds.db`, an Askar store with every key, encrypted with a passkey that is not
